@@ -17,9 +17,8 @@
     <!-- NAVEGAÇÃO -->
     <header class="topo">
         <nav class="menu">
-            <a href="#">Minha Galeria</a>
-            <a href="#">Etc...</a>
-            <a href="#">Blog</a>
+            <a href="#" class="myGaleria">Minha Galeria</a>
+            <a href="#" class="myGlog">Blog</a>
         </nav>
     </header>
 
@@ -33,13 +32,13 @@
 
             <!-- ÍCONES SOCIAIS -->
             <div class="redes">
-                <a href="#" aria-label="Instagram">
+                <a href="https://www.instagram.com/fhr_lucas?hvrq=MXEweGxnMzRndHE5NQ==" aria-label="Instagram">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
-                <a href="#" aria-label="Threads">
+                <a href="https://www.threads.com/@fhr_lucas" aria-label="Threads">
                     <i class="fa-brands fa-threads"></i>
                 </a>
-                <a href="#" aria-label="Telegram">
+                <a href="https://t.me/LUccas232" aria-label="Telegram">
                     <i class="fa-brands fa-telegram"></i>
                 </a>
             </div>
@@ -54,45 +53,13 @@
 </main>
 
 <script src="https://kit.fontawesome.com/e95faa2737.js" crossorigin="anonymous"></script>
-
-<!-- Tela de bloqueio -->
-<div id="telaBloqueio" class="tela-bloqueio" aria-hidden="true">
-    <img src="emDesenvolvimento.jpeg" alt="O site está em desenvolvimento" draggable="false">
-</div>
-
 <script>
-document.addEventListener('DOMContentLoaded', () => {
-    const TEMPO_TRAVA_MS = 2000;
-    const tela = document.getElementById('telaBloqueio');
-    const conteudoPagina = document.querySelector('main');
-
-    setTimeout(() => {
-        // Só agora mostra a imagem e trava o site
-        tela.classList.add('ativa');
-        tela.setAttribute('aria-hidden', 'false');
-
-        document.documentElement.classList.add('travado');
-        document.body.classList.add('travado');
-
-        if (conteudoPagina) {
-            conteudoPagina.setAttribute('inert', '');
-            conteudoPagina.setAttribute('aria-hidden', 'true');
-        }
-
-        const bloquearEvento = (e) => e.preventDefault();
-        window.addEventListener('wheel', bloquearEvento, { passive: false });
-        window.addEventListener('touchmove', bloquearEvento, { passive: false });
-        window.addEventListener('keydown', (e) => {
-            const teclasBloqueadas = [
-                'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
-                'PageUp', 'PageDown', 'Home', 'End', ' ', 'Tab'
-            ];
-            if (teclasBloqueadas.includes(e.key)) e.preventDefault();
-        }, { passive: false });
-        tela.addEventListener('contextmenu', bloquearEvento);
-    }, TEMPO_TRAVA_MS);
-});
+    document.querySelector(".myGlog").addEventListener("click",()=>{
+        window.location.href = "blog/app.html";
+    });
+    document.querySelector(".myGaleria").addEventListener("click",()=>{
+        window.location.href = "galeria/index.html";
+    });
 </script>
-
 </body>
 </html>
