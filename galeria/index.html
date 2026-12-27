@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="pagina">
+    <header class="topo">
+        <h1>Minha Galeria</h1>
+    </header>
+
+    <section class="grade-imagens">
+        <!-- COLUNA ESQUERDA -->
+        <div class="coluna-esq">
+            <div class="quadro alto-medio">
+                <img src="" alt="imagem não carregada">
+            </div>
+            <div class="quadro alto-grande">
+                <img src="img2.jpg" alt="imagem não carregada">
+            </div>
+            <div class="quadro alto-pequeno">
+                <img src="img3.jpg" alt="imagem não carregada">
+            </div>
+        </div>
+
+        <!-- COLUNA DIREITA -->
+        <div class="coluna-dir">
+            <div class="quadro alto-medio">
+                <img src="img4.jpg" alt="Imagem 4">
+            </div>
+            <div class="quadro alto-medio-2">
+                <img src="img5.jpg" alt="Imagem 5">
+            </div>
+            <div class="quadro alto-grande-2">
+                <img src="img6.jpg" alt="Imagem 6">
+            </div>
+        </div>
+    </section>
+</main>
+
+<div id="telaBloqueio" class="tela-bloqueio" aria-hidden="true">
+    <img src="emDesenvolvimento.jpeg" alt="O site está em desenvolvimento" draggable="false">
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const TEMPO_TRAVA_MS = 2000;
+    const tela = document.getElementById('telaBloqueio');
+    const conteudoPagina = document.querySelector('main');
+
+    setTimeout(() => {
+        // Só agora mostra a imagem e trava o site
+        tela.classList.add('ativa');
+        tela.setAttribute('aria-hidden', 'false');
+
+        document.documentElement.classList.add('travado');
+        document.body.classList.add('travado');
+
+        if (conteudoPagina) {
+            conteudoPagina.setAttribute('inert', '');
+            conteudoPagina.setAttribute('aria-hidden', 'true');
+        }
+
+        const bloquearEvento = (e) => e.preventDefault();
+        window.addEventListener('wheel', bloquearEvento, { passive: false });
+        window.addEventListener('touchmove', bloquearEvento, { passive: false });
+        window.addEventListener('keydown', (e) => {
+            const teclasBloqueadas = [
+                'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
+                'PageUp', 'PageDown', 'Home', 'End', ' ', 'Tab'
+            ];
+            if (teclasBloqueadas.includes(e.key)) e.preventDefault();
+        }, { passive: false });
+        tela.addEventListener('contextmenu', bloquearEvento);
+    }, TEMPO_TRAVA_MS);
+});
+</script>
+</body>
+</html>
