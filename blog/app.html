@@ -41,8 +41,8 @@
 </main>
     <script>
 
-        if(sessionStorage.getItem("app.html") !== "true"){
-            window.location.replace("index.html");
+        if(sessionStorage.getItem("index.html") !== "true"){
+            window.location.replace("../index.html");
         }
         const dataAtual = document.querySelector(".dataAtual");
         const formatador = new Intl.DateTimeFormat("pt-br",{
