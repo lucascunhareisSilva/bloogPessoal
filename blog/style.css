@@ -1,5 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -59,11 +58,14 @@ body {
 
 /* conteudo da pagina */
 .conteudo{
-  font-family: "Dancing Script", cursive;
+  
+.lora-<uniquifier> {
+  font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
-  font-size: 18px;
-  font-style: normal
+  font-style: normal;
+  letter-spacing: 0.2rem;
+    }
 }
 
 /* Coluna direita (caixa com borda em degradê) */
