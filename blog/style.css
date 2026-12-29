@@ -58,14 +58,14 @@ body {
 
 /* conteudo da pagina */
 .conteudo{
-  
+
 .lora-<uniquifier> {
   font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-  letter-spacing: 0.2rem;
-    }
+letter-spacing: 30%;
+}
 }
 
 /* Coluna direita (caixa com borda em degradê) */
@@ -110,11 +110,13 @@ body {
     }
 
     .topo h1 {
-        font-size: 2rem;
-        font-family: "Dancing Script", cursive;
-        font-optical-sizing: auto;
-        font-weight: <weight>;
-        font-style: normal;
+        .lora-<uniquifier> {
+          font-family: "Lora", serif;
+          font-optical-sizing: auto;
+          font-weight: <weight>;
+          font-style: normal;
+        letter-spacing: 30%;
+    }
     }
 
     .area-principal {
@@ -133,9 +135,12 @@ body {
         min-height: 300px;
     }
     .conteudo{
-        font-family: "Dancing Script", cursive;
-        font-optical-sizing: auto;
-        font-weight: <weight>;
-        font-style: normal;
+        .lora-<uniquifier> {
+      font-family: "Lora", serif;
+      font-optical-sizing: auto;
+      font-weight: <weight>;
+      font-style: normal;
+      letter-spacing: 30%;
+        }
     }
 }
