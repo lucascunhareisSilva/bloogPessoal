@@ -41,7 +41,9 @@
 </main>
     <script>
 
-        
+        if(sessionStorage.getItem("acessoLiberado") !== "true"){
+            window.location.replace("/");
+        }
         const dataAtual = document.querySelector(".dataAtual");
         const formatador = new Intl.DateTimeFormat("pt-br",{
             dateStyle:"full",
