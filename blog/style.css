@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
 * {
     margin: 0;
     padding: 0;
@@ -26,12 +26,10 @@ body {
 
 .topo h1 {
     
-.lora-<uniquifier> {
   font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-}
 }
 
 /* ---------- ÁREA PRINCIPAL ---------- */
@@ -57,14 +55,10 @@ body {
 
 /* conteudo da pagina */
 .conteudo{
-
-.lora-<uniquifier> {
   font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
-letter-spacing: 30%;
-}
 }
 
 /* Coluna direita (caixa com borda em degradê) */
@@ -109,13 +103,10 @@ letter-spacing: 30%;
     }
 
     .topo h1 {
-        .lora-<uniquifier> {
-          font-family: "Lora", serif;
-          font-optical-sizing: auto;
-          font-weight: <weight>;
-          font-style: normal;
-        letter-spacing: 30%;
-    }
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
     }
 
     .area-principal {
@@ -134,12 +125,9 @@ letter-spacing: 30%;
         min-height: 300px;
     }
     .conteudo{
-        .lora-<uniquifier> {
-      font-family: "Lora", serif;
-      font-optical-sizing: auto;
-      font-weight: <weight>;
-      font-style: normal;
-      letter-spacing: 30%;
-        }
+        font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
     }
 }
